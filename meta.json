@@ -1,13 +1,13 @@
 {
  "loto6": {
-  "count": 2156,
-  "latest": 2156,
-  "sha256": "2f4e71b09df2c22e6479772ef4eea31a7cb9fecf83b16fedc9ec9bd58e848f80"
+  "count": 2157,
+  "latest": 2157,
+  "sha256": "68fc9d9f5d41d41eb52adcb45d9828ee44ae4252f8e9529844d0324269e283a9"
  },
  "loto7": {
   "count": 704,
   "latest": 704,
   "sha256": "d48d2f23f424e2477345a61835655b678c3da2e56cec834833535a19e77c74a4"
  },
- "updated": "2026-11-20T22:10:07+09:00"
+ "updated": "2026-11-23T22:10:04+09:00"
 }
